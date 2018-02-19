@@ -13,14 +13,16 @@ Møde hos PROSA. Tilstede: Ole Tange, Niels Abildgaard, Jens Egholm
     1. Skarp kerne af forslag skal defineres i samarbejde med få interessenter.
       * Her vil vi inddrage PROSA, Magenta og RedHat
     2. Motivation og baggrund for forslaget skal udarbejdes fyldestgørende.
-      * Her vil vi forsøge at inddrage: OS2, startups, universiteter (ITU, DIKU, AU), Søren Laursen, DJØF, IDA, Magisternes, HK/Samdata, Rolf Bjerre
+      * Her vil vi forsøge at inddrage: OS2, Søren Lauesen, DJØF, IDA, Magisternes, HK/Samdata.
+      * Vi vil også forsøge at formulere argumenter som kan spises af folk i startupverdnen.
       * Parterne i denne runde skal som udgangspunkt tilbydes at skrives på som forslagsstillere
     3. Forslag sendes i høring hos alle potentielle partnere, og der rettes til i motivation og baggrund.
-      * Her vil vi forsøge at inddrage: Politikere (LA, Radikale (Karen Melchior), S, SF, E, flere?), forbrugerrådet, Martin von Haller (advokat), Aflyttet (24/7), Henrik Føhns (Techtopia)
+      * Her vil vi forsøge at inddrage: Politikere (LA, Radikale (Karen Melchior), S, SF, E, flere?), forbrugerrådet, Martin von Haller (advokat), universiteter (ITU, DIKU, AU), Rolf Bjerre.
       * Politikere skal som udgangspunkt tilbydes at skrives op som presskontakt
     4. Der bygges en simpel hjemmeside som vi kan bruge til at samle kontaktinformation på støtter.
       * Hjemmesiden har en sign-up funktionalitet, så vi kan registrere hvor mange der er interesserede i forslaget, før vi går i luften. Derudover vil vi registrere besøgende, så vi kan se hvor mange der besøger, men ikke registrerer sig.
     5. Stor lancering af bogerforslag, ved brug af hjemmeside, sociale medier, og traditionelle medier.
+      * I denne forbindelse bør vi have snakket med Aflyttet (24/7), Henrik Føhns (Techtopia) for at se om de vil lave noget program om os.
   * Se [wikisiden om forslagsiterationer](https://github.com/offentligit/borgerforslag/wiki/Plan-for-projektet)
   * Vi mødes med Ole snarest muligt for at gennemgå forslaget med PROSA.
 * Markedsføring
