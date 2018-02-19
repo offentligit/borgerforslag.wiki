@@ -36,6 +36,6 @@ Møde hos PROSA. Tilstede: Ole Tange, Niels Abildgaard, Jens Egholm
   * Til markedsføringsfase kan vi få indslag i Version2 og PROSA bladet. Derudover bør vi koordinere læserbreve til de fleste aviser, samt kronikker til de mest relevante, evt. med forskellige vinkler / nyheder (overvej segmenter: socialistisk, LA/iværksætter/frihedsargumentet, flere?)
   * Vi mødes med Jakob snarest muligt.
 * Modstandere
-  * Vi talte kort om hvem, der kunne have noget imod forslaget. Netcompany, CSC, KMD og Combit blev nævnt. Forventningen er at de primært ville argumentere for 1) de kan ikke tjene penge hvis de udvikler open source og 2) de kan ikke sælge produktet igen, og derved ikke tjene penge.
+  * Vi talte kort om hvem, der kunne have noget imod forslaget. Netcompany, CSC, KMD og Kombit blev nævnt. Forventningen er at de primært ville argumentere for 1) de kan ikke tjene penge hvis de udvikler open source og 2) de kan ikke sælge produktet igen, og derved ikke tjene penge.
 * Kollaborationsværktøj
-  * Ole nævnte at vi skal oprette et kollaborationsværktøj, så vi kan inddrage samarbejdspartnere
+  * Ole nævnte at vi skal oprette et kollaborationsværktøj, så vi kan inddrage samarbejdspartnere.
