@@ -19,7 +19,9 @@ Interessenterne, vi ønsker at involvere i denne fase, er Prosa, Redhat, Magenta
 Efter kernen er på plads, skal det bredere materiale, der understøtter forslaget, gøres mere udførligt.
 Hvordan søger vi for at formulere motivation og baggrund bedst muligt; hvordan rammer vi alle interessentgrupper; osv.
 
-Interessenterne, vi ønsker at involvere i denne fase, er ...
+Interessenterne, vi ønsker at involvere i denne fase, er OS2, Søren Lauesen, DJØF, IDA, Magisternes, HK/Samdata.
+
+Samtidig skal vi forhøre os hos diverse startup founders, for at finde ud af om vi kan finde formuleringer, der også appellerer til dem.
 
 # Forslag sendes i høring hos alle potentielle partnere, og der rettes til i motivation og baggrund.
 
@@ -27,7 +29,11 @@ Det materiale, vi har bygget, sendes nu i høring hos alle de partnere vi kunne 
 
 Listen af potentielle partnere ser i øjeblikket således ud:
 
-- ...
+- Politikere (LA, Radikale (Karen Melchior), S, SF, E, flere?)
+- forbrugerrådet tænk,
+- universiteter (ITU, DIKU, AU),
+- Rolf Bjerre
+- startups,
 - ...
 
 # Der bygges en simpel hjemmeside som vi kan bruge til at samle kontaktinformation på støtter.
