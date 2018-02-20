@@ -20,7 +20,7 @@ Møde hos PROSA. Tilstede: Ole Tange, Niels Abildgaard, Jens Egholm
       * Her vil vi forsøge at inddrage: Politikere (LA, Radikale (Karen Melchior), S, SF, E, flere?), forbrugerrådet, Martin von Haller (advokat), universiteter (ITU, DIKU, AU), Rolf Bjerre.
       * Politikere skal som udgangspunkt tilbydes at skrives op som presskontakt
     4. Der bygges en simpel hjemmeside som vi kan bruge til at samle kontaktinformation på støtter.
-      * Hjemmesiden har en sign-up funktionalitet, så vi kan registrere hvor mange der er interesserede i forslaget, før vi går i luften. Derudover vil vi registrere besøgende, så vi kan se hvor mange der besøger, men ikke registrerer sig.
+      * Hjemmesiden har en sign-up funktionalitet, såd vi kan registrere hvor mange der er interesserede i forslaget, før vi går i luften. Derudover vil vi registrere besøgende, så vi kan se hvor mange der besøger, men ikke registrerer sig.
     5. Stor lancering af bogerforslag, ved brug af hjemmeside, sociale medier, og traditionelle medier.
       * I denne forbindelse bør vi have snakket med Aflyttet (24/7), Henrik Føhns (Techtopia) for at se om de vil lave noget program om os.
   * Se [wikisiden om forslagsiterationer](https://github.com/offentligit/borgerforslag/wiki/Plan-for-projektet)
@@ -33,7 +33,7 @@ Møde hos PROSA. Tilstede: Ole Tange, Niels Abildgaard, Jens Egholm
       2. NemID / MitID
       3. Find 3. case (sundhedssystemet (korrekt/efterladte bryst)?)
   * Vi talte løst om at lave et thunderclap (éen stor synkroniseret mediestorm), men var stadig lidt i tvivl om den bedste fremgangsmåde. Ole anbefalede at vi holder et møde med PROSAs medieansvarlige, Jakob.
-  * Til markedsføringsfase kan vi få indslag i Version2 og PROSA bladet. Derudover bør vi koordinere læserbreve til de fleste aviser, samt kronikker til de mest relevante, evt. med forskellige vinkler / nyheder (overvej segmenter: socialistisk, LA/iværksætter/frihedsargumentet, flere?)
+  * Til markedsføringsfase kan vi formodentlig få indslag i Version2 og PROSA bladet. Derudover bør vi koordinere læserbreve til de fleste aviser, samt kronikker til de mest relevante, evt. med forskellige vinkler / nyheder (overvej segmenter: socialistisk, LA/iværksætter/frihedsargumentet, flere?)
   * Vi mødes med Jakob snarest muligt.
 * Modstandere
   * Vi talte kort om hvem, der kunne have noget imod forslaget. Netcompany, CSC, KMD og Kombit blev nævnt. Forventningen er at de primært ville argumentere for 1) de kan ikke tjene penge hvis de udvikler open source og 2) de kan ikke sælge produktet igen, og derved ikke tjene penge.
