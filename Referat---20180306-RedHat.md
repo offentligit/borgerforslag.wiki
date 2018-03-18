@@ -1,9 +1,9 @@
-Til stede: Laura (RedHat), X og Jens
+Til stede: Laura (RedHat), Gianfranco og Jens
 
 * Jens præsenterede initiativet, nuværende status samt planerne for iterationer i fremtiden
 * Laura fortalte at RedHat allerede har forsøgt at tage kontakt til interessenter og politikere
   * Laura nævnte bl.a. at de har snakket med Lisbeth Poulsen fra SF, Alternativet, Helena Turunen (Finland)
-  * X anbefalede at vi tog fat i ovenstående samt Dell og deres kontakter i Tyskland og Europaparlamentet
+  * Gianfranco anbefalede at vi tog fat i ovenstående samt Dell og deres kontakter i Tyskland og Europaparlamentet
 * Laura foreslog at vi startede events, hvor vi i højere grad italesatte FOSS og kom i kontakt med forskellige aktører, som bruger/sælger FOSS
   * RedHat holder på torsdag et heldagsevent (Container native readshow), hvor der kommer mange forskellige parter. Laura inviterede Jens eller andre.
 * RedHat deltager ikke i folkemødet, men kan give kontakter til folk, der er til stede på mødet
