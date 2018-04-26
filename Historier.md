@@ -13,3 +13,8 @@ Denne side er til for at samle historier om offentlige IT-projekter, der er gåe
 5. NETS ejer både hele NemID platformen **og navnet!!!** så staten er blevet nødt til at skifte navn for at sende i udbud. Alle steder der integrerer skal nu også skiftes. Det nye navn + logo alene kostede 300.000 kr.
   https://www.computerworld.dk/art/239531/derfor-skifter-nemid-navn-til-mitid-laegger-op-til-stort-opgoer-med-nets-og-papkortet
 6. Regeringen synes det er opgavetyveri når f.eks. kommunerne bruger open source: *Debat om Brugerklubben SBSYS i Børsen* http://sbsys.dk/aktuelt
+7. Laura Erdem skrev om metaforer: "Den med bilen er god, men måske fx et eksempel kunne bruges med iPhone: hvis du har en masser billeder, kontakter, apps, osv og prøver at skifte telefonen til Samsung vil du ikke kunne så nemt overføre det hele for info er "låst ind". Det samme med fx data i cloud hos de forskeldige leverandører. Det er nemt at får det ind, men kan være besværligt at flytte andet sted uden deres hjælp med deres egne "lukkede" værktøjer."
+8. Laura Erdem skrev: "jeg synes at i burde understrege forskellen mellem:
+  - Leverandører (som kan have produkter byggede på åbne eller lukkede standarder
+  - IT løsninger byggende virskomheder (sådan nogen som ATEA, NetCompany, NNIT, Miracle, osv)
+  - IT specialister in-house siddende hos den offentlige."
