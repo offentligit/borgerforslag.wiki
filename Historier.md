@@ -12,3 +12,4 @@ Denne side er til for at samle historier om offentlige IT-projekter, der er gåe
 4. **usubstantieret** Jeg mener der på et tidspunkt var en historie om et firma, der tjente penge på drift af et gammelt system, og at det ikke kunne betale sig for dem at lave det nye system, som de også vandt udbud på, færdigt, da de så ville tjene mindre. Selv efter dagbøder.
 5. NETS ejer både hele NemID platformen **og navnet!!!** så staten er blevet nødt til at skifte navn for at sende i udbud. Alle steder der integrerer skal nu også skiftes. Det nye navn + logo alene kostede 300.000 kr.
   https://www.computerworld.dk/art/239531/derfor-skifter-nemid-navn-til-mitid-laegger-op-til-stort-opgoer-med-nets-og-papkortet
+6. Regeringen synes det er opgavetyveri når f.eks. kommunerne bruger open source: *Debat om Brugerklubben SBSYS i Børsen* http://sbsys.dk/aktuelt
